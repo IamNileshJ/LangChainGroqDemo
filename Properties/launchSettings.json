@@ -3,7 +3,7 @@
     "LangChainGroqDemo": {
       "commandName": "Project",
       "environmentVariables": {
-        "GROQ_API_KEY": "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"
+        "GROQ_API_KEY": ""
       }
     }
   }
